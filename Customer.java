@@ -26,6 +26,10 @@ public class Customer {
         return this.custForename + " " + this.custSurname;
     }   
 
+    public String getCustId() {
+        return this.custId;
+    }
+
     public boolean hasActiveOrder() {
         return this.custHasActiveOrder;
     }
